@@ -28,7 +28,7 @@
     ".next/types/**/*.ts",
     "**/*.ts",
     "**/*.tsx"
-  ],
+, "src/app/about/whatiscontributor/page.js"  ],
   "exclude": [
     "node_modules"
   ]

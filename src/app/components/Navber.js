@@ -27,19 +27,19 @@ export default function Navbar() {
             </button>
             <div className="absolute left-0 hidden group-hover:block hover:block bg-white shadow-md mt-2 rounded-md w-72">
               <Link
-                href="/about/what-is-wordcamp"
+                href="/about/whatiswordcamp"
                 className="block px-4 py-2 hover:bg-gray-100"
               >
                 What is WordCamp?
               </Link>
               <Link
-                href="/about/contributor-day"
+                href="/about/whatiscontributor"
                 className="block px-4 py-2 hover:bg-gray-100"
               >
                 What is Contributor Day?
               </Link>
               <Link
-                href="/about/code-of-conduct"
+                href="/about/codeofconduct"
                 className="block px-4 py-2 hover:bg-gray-100"
               >
                 Code of Conduct
@@ -51,7 +51,7 @@ export default function Navbar() {
                 Organizers
               </Link>
               <Link
-                href="/about/agreement"
+                href="/about/word"
                 className="block px-4 py-2 hover:bg-gray-100"
               >
                 Agreement among WordCamp Organizers, Speakers, Sponsors, and Volunteers
@@ -83,20 +83,14 @@ export default function Navbar() {
           {/* Sponsors Dropdown */}
           <div className="group relative">
             <button className={`${linkClass} flex items-center gap-1`}>
-              Sponsors <span>▾</span>
+              Sponsor <span>▾</span>
             </button>
-            <div className="absolute left-0 hidden group-hover:block hover:block bg-white shadow-md mt-2 rounded-md">
+            <div className="absolute hidden group-hover:block hover:block bg-white shadow-md mt-2 rounded-md">
               <Link
-                href="/sponsors/gold"
-                className="block px-4 py-2 hover:bg-gray-100"
+                href="/sponsors/individual"
+                className="block px-20 py-1 hover:bg-gray-100"
               >
-                Gold Sponsors
-              </Link>
-              <Link
-                href="/sponsors/silver"
-                className="block px-4 py-2 hover:bg-gray-100"
-              >
-                Silver Sponsors
+                individual Sponsor
               </Link>
             </div>
           </div>
@@ -146,20 +140,20 @@ export default function Navbar() {
             {/* Mobile About Section */}
             <div className="py-2">
               <div className="font-medium">About</div>
-              <Link href="/about/what-is-wordcamp" className="block pl-4 py-2 hover:bg-gray-100">
+              <Link href="/about/whatiswordcamp" className="block pl-4 py-2 hover:bg-gray-100">
                 What is WordCamp?
               </Link>
-              <Link href="/about/contributor-day" className="block pl-4 py-2 hover:bg-gray-100">
+              <Link href="/about/contributor" className="block pl-4 py-2 hover:bg-gray-100">
                 What is Contributor Day?
               </Link>
-              <Link href="/about/code-of-conduct" className="block pl-4 py-2 hover:bg-gray-100">
+              <Link href="/about/codeofconduct" className="block pl-4 py-2 hover:bg-gray-100">
                 Code of Conduct
               </Link>
               <Link href="/about/organizers" className="block pl-4 py-2 hover:bg-gray-100">
                 Organizers
               </Link>
-              <Link href="/about/agreement" className="block pl-4 py-2 hover:bg-gray-100">
-                Agreement
+              <Link href="/about/word" className="block pl-4 py-2 hover:bg-gray-100">
+                word
               </Link>
             </div>
 

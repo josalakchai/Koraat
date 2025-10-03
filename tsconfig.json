@@ -28,7 +28,11 @@
     ".next/types/**/*.ts",
     "**/*.ts",
     "**/*.tsx"
+<<<<<<< HEAD
 , "src/app/about/whatiscontributor/page.js"  ],
+=======
+, "src/app/particle/page.js", "src/app/page.js", "tailwind.config.js"  ],
+>>>>>>> 1784fb28dff0dc3998a3a7cd5b34fe74fbd62f40
   "exclude": [
     "node_modules"
   ]
